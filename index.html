@@ -6,7 +6,7 @@
   <meta name="theme-color" content="#06030f" />
   <meta property="og:type" content="website" />
   <meta property="og:title" content="Happy Birthday, Rezza Mae! 💖" />
-  <meta property="og:description" content="A heartfelt neon-pink birthday surprise with music, memories, fireworks, and an emotional message for Rezza Mae." />
+  <meta property="og:description" content="A pink birthday surprise with music, photos, and a birthday message for Rezza Mae." />
   <meta property="og:image" content="https://kirito270904.github.io/rezza-mae-birthday/photos/pic1.jpg" />
   <title>Happy Birthday, Rezza Mae! 💖</title>
 
@@ -1148,16 +1148,6 @@
       padding-right: 48px;
     }
 
-    .letter-subtitle {
-      font-size: 0.74rem;
-      font-weight: 600;
-      letter-spacing: 0.6px;
-      color: #a64d7d;
-      padding-bottom: 9px;
-      margin-bottom: 11px;
-      border-bottom: 1.5px solid rgba(255, 77, 166, 0.28);
-    }
-
     .letter-body {
       font-size: 0.89rem;
       line-height: 1.55;
@@ -1233,7 +1223,7 @@
         <div class="gift-body"></div>
       </div>
       <h1 class="start-title">Birthday Surprise</h1>
-      <p class="start-subtitle">🔊 Turn up your volume and tap below to unwrap your birthday surprise with music</p>
+      <p class="start-subtitle">🔊 Turn up your volume and tap below to open your birthday surprise</p>
       <button id="startGiftBtn" class="start-open-btn" type="button">💖 Tap to Open Surprise 🎵</button>
     </div>
   </div>
@@ -1344,7 +1334,7 @@
   <div id="photoLightbox" class="modal-backdrop">
     <div class="lightbox-card" id="lightboxCard">
       <button id="lightboxClose" class="modal-x" type="button" aria-label="Close">✕</button>
-      <div class="lightbox-badge">Birthday Memory 💖</div>
+      <div class="lightbox-badge">Rezza Mae 💖</div>
       <img id="lightboxImg" src="" alt="Rezza Mae" />
       <p id="lightboxQuote" class="lightbox-quote"></p>
       <div id="galleryDots" class="gallery-dots"></div>
@@ -1360,9 +1350,8 @@
     <div class="letter-card" id="letterCard">
       <div class="letter-seal" aria-hidden="true">💖</div>
       <div class="letter-title">Dear Rezza Mae,</div>
-      <div class="letter-subtitle">A heartfelt birthday note — read slowly 💌</div>
       <div id="letterBody" class="letter-body"></div>
-      <div id="letterSign" class="letter-sign">With genuine prayers and warmest wishes for you 💖</div>
+      <div id="letterSign" class="letter-sign">Always cheering for you 💖</div>
       <button id="closeLetterBtn" class="pill-btn primary letter-close" type="button">Close</button>
     </div>
   </div>
@@ -1374,61 +1363,58 @@
     const HER_MEMORIES = [
       {
         src: "photos/pic1.jpg",
-        shortQuote: "A smile full of grace and quiet strength 🌸",
-        spreadQuote: "Happy Birthday, Rezza Mae! 💖 Your calm smile carries so much warmth — salamat for being such a blessing to everyone around you."
+        shortQuote: "So pretty and glowing sa imong smile 🌸",
+        spreadQuote: "Happy birthday, Rezza Mae! Nindot kaayo ka tan-awon kung mag-smile ka ingon ani. 💖"
       },
       {
         src: "photos/pic2.jpg",
-        shortQuote: "Soft, genuine, and effortlessly radiant ✨",
-        spreadQuote: "Even in simple quiet moments, you shine without trying. Hinaot nga gaan ra permi imong mga adlaw! 🌸💖"
+        shortQuote: "Cute kaayo ka diri, natural lang ✨",
+        spreadQuote: "Simple lang pero grabe ka pretty. Unta malipayon ka permi sa imong adlaw! 🌸💖"
       },
       {
         src: "photos/pic3.jpg",
-        shortQuote: "Peace looks so beautiful on you, Rezza 💫",
-        spreadQuote: "No matter how noisy or tiring the world gets, I pray your heart always finds quiet peace like this. 💖"
+        shortQuote: "Ang kalinaw tan-awon nimo diri 💫",
+        spreadQuote: "Pray nako nga permi ingon ani ka malinawon ug gaan imong pamati, Rezza Mae. 💖"
       },
       {
         src: "photos/pic4.jpg",
-        shortQuote: "Carrying bright energy everywhere you go ✨",
-        spreadQuote: "Padayon lang sa imong mga damgo, Rezza Mae — every hard step you take quietly matters more than you know! 🌟💖"
+        shortQuote: "Bright kaayo imong energy permi ✨",
+        spreadQuote: "Padayon lang sa imong mga damgo. Kabalo ko nga layo pa ka og maabtan! 🌟💖"
       },
       {
         src: "photos/pic5.jpg",
-        shortQuote: "Warm sunlight fits your kind soul perfectly 🤍",
-        spreadQuote: "May this new year bring you soft mornings, genuine laughter, and people who value your heart the way you deserve. 💖"
+        shortQuote: "Nindot kaayo ka sa adlawan, fresh lang 🤍",
+        spreadQuote: "Unta karong tuiga puno ka og maayong balita, tinuod nga katawa, ug maayong mga tawo sa imong palibot. 💖"
       },
       {
         src: "photos/pic6.jpg",
-        shortQuote: "So proud of who you are becoming 🌸",
-        spreadQuote: "Looking at how far you've come, you deserve to celebrate yourself loudly today — proud kaayo ko nimo! 🎉💖"
+        shortQuote: "Proud ko nimo permi 🌸",
+        spreadQuote: "Layo na ka og naabot, Rezza Mae. Deserve gyud nimo mag-celebrate ug malipay karon! 🎉💖"
       },
       {
         src: "photos/pic7.jpg",
-        shortQuote: "Calm heart, strong mind, kind soul 💗",
-        spreadQuote: "Kung kapoyon man usahay, ayaw kahadlok mopahulay. You don't have to carry everything all at once. Amping permi! 💖"
+        shortQuote: "Cute, simple, ug buotan gyud ka 💗",
+        spreadQuote: "Kung kapoyon na ka usahay, pahulay lang una ha. Amping permi sa imong kaugalingon! 💖"
       },
       {
         src: "photos/pic8.jpg",
-        shortQuote: "Never lose that warm, gentle smile 🎂💖",
-        spreadQuote: "Here's to every silent prayer finally coming true. Happy Birthday, Rezza Mae — you are deeply appreciated, always. 💖"
+        shortQuote: "Ayaw gyud kalimot og smile 🎂💖",
+        spreadQuote: "Happy birthday, Rezza Mae! Unta matuman tanang pangandoy ug prayers sa imong heart. 💖"
       }
     ];
 
     const COUNTDOWN_WORDS = ["3", "2", "1", "HAPPY", "BIRTHDAY", "TO", "REZZA", "MAE", "❤"];
 
-    // Heartfelt & emotional birthday greeting in English with a soft touch of Bisaya
+    // Natural, genuine birthday greeting in Bisaya-English
     const LETTER_LINES = [
-      "Happy birthday, Rezza Mae. More than anything, I just want to thank you for simply being you.",
-      "Salamat kaayo sa tanang kalipay, kabuotan, ug kahayag nga imong dala sa mga tawo sa imong palibot.",
-      "Even on the heavy days you don't always talk about, remember how strong and deeply appreciated you are.",
-      "You have a quiet way of making ordinary moments feel warmer, lighter, and worth remembering.",
-      "Sa imong bag-ong tuig, hinaot nga gaan ra permi ang imong dughan ug malinawon ang imong hunahuna.",
-      "May life finally give back the same kindness, patience, and genuine care that you always share.",
-      "If things ever feel overwhelming, please don't forget to pause, breathe, and be gentle with yourself too.",
-      "Proud kaayo ko nimo sa tanang imong naabot, ug sa tanang hilom nga pagpaningkamot nga wala makita sa uban.",
-      "Here's to brighter mornings, answered prayers, and a year filled with the love and peace you truly deserve.",
-      "Amping permi, ayaw kalimti og pahiyom — Happy Birthday, Rezza Mae. 💖",
-      "P.S. Dili ko magdali ug walay pressure ha… pero kung pwede ra, okay ra ba manguyab ko nimo? 😊💖"
+      "Happy birthday, Rezza Mae! 💖",
+      "Salamat kaayo sa tanang kabuotan ug kalipay nga imong ginahatag sa mga tawo sa imong palibot.",
+      "Bisan sa mga adlaw nga kapoy ka o daghan kag giatubang, ayaw kalimti nga strong ka ug dako kaayo kag bili.",
+      "Dili lang nako permi masulti, pero proud kaayo ko nimo sa tanang imong naabot ug paningkamot.",
+      "Sa imong bag-ong tuig, pray nako nga gaan permi imong pamati ug malinawon imong hunahuna.",
+      "Unta daghan pa ka og rason nga mo-smile, ug matuman tanang pangandoy sa imong kasingkasing.",
+      "Amping permi ha, ayaw kalimot og pahulay kung kapoyon na. Happy birthday usab, Rezza Mae! 🎂💖",
+      "Kung pwede ra unta ko mangutana, okay ra ba manguyab ko nimo? Walay pressure ha, maghulat ra ko. 😊💖"
     ];
 
     // Pre-decode all 8 photos asynchronously
@@ -2140,7 +2126,7 @@
               <div style="text-align:center;padding:18px;background:linear-gradient(180deg,#ffffff 0%,#fff0f7 100%);width:100%;height:100%;border-radius:10px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px;color:#561a44;">
                 <div style="font-size:2.4rem;">🌸💖</div>
                 <div style="font-family:'Dancing Script',cursive;font-size:1.65rem;font-weight:700;color:#d90452;">Keep Shining</div>
-                <div style="font-size:0.8rem;line-height:1.45;color:#7d2c5e;">May every wish in your heart come true today &amp; always ✨</div>
+                <div style="font-size:0.8rem;line-height:1.45;color:#7d2c5e;">Happy birthday! Unta matuman tanan imong pangandoy ✨</div>
               </div>
             `;
           }
@@ -2266,7 +2252,7 @@
       LETTER_LINES.forEach((line, i) => {
         const div = document.createElement('div');
         div.className = 'letter-line'
-          + ((i === 3 || i === 6 || i === 8) ? ' stanza-gap' : '')
+          + ((i === 1 || i === 4 || i === 6) ? ' stanza-gap' : '')
           + (i === LETTER_LINES.length - 1 ? ' letter-ps' : '');
         div.textContent = line;
         div.style.animationDelay = `${0.16 + i * 0.22}s`;
