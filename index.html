@@ -1175,6 +1175,14 @@
 
     .letter-line.stanza-gap { margin-top: 12px; }
 
+    .letter-line.letter-ps {
+      margin-top: 14px;
+      padding-top: 10px;
+      border-top: 1px dashed rgba(255, 77, 166, 0.35);
+      color: #a61458;
+      font-style: italic;
+    }
+
     @keyframes letterIn {
       to { opacity: 1; transform: translateY(0); }
     }
@@ -1406,7 +1414,7 @@
       }
     ];
 
-    const COUNTDOWN_WORDS = ["3", "2", "1", "HAPPY", "BIRTHDAY", "TO", "REZZA", "MAY", "❤"];
+    const COUNTDOWN_WORDS = ["3", "2", "1", "HAPPY", "BIRTHDAY", "TO", "REZZA", "MAE", "❤"];
 
     // Heartfelt & emotional birthday greeting in English with a soft touch of Bisaya
     const LETTER_LINES = [
@@ -1419,7 +1427,8 @@
       "If things ever feel overwhelming, please don't forget to pause, breathe, and be gentle with yourself too.",
       "Proud kaayo ko nimo sa tanang imong naabot, ug sa tanang hilom nga pagpaningkamot nga wala makita sa uban.",
       "Here's to brighter mornings, answered prayers, and a year filled with the love and peace you truly deserve.",
-      "Amping permi, ayaw kalimti og pahiyom — Happy Birthday, Rezza Mae. 💖"
+      "Amping permi, ayaw kalimti og pahiyom — Happy Birthday, Rezza Mae. 💖",
+      "P.S. Dili ko magdali ug walay pressure ha… pero kung pwede ra, okay ra ba manguyab ko nimo? 😊💖"
     ];
 
     // Pre-decode all 8 photos asynchronously
@@ -2256,7 +2265,9 @@
       letterBody.innerHTML = '';
       LETTER_LINES.forEach((line, i) => {
         const div = document.createElement('div');
-        div.className = 'letter-line' + ((i === 3 || i === 6 || i === 8) ? ' stanza-gap' : '');
+        div.className = 'letter-line'
+          + ((i === 3 || i === 6 || i === 8) ? ' stanza-gap' : '')
+          + (i === LETTER_LINES.length - 1 ? ' letter-ps' : '');
         div.textContent = line;
         div.style.animationDelay = `${0.16 + i * 0.22}s`;
         letterBody.appendChild(div);
